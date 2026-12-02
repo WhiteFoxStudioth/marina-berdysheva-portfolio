@@ -103,9 +103,9 @@
       if(el)el.src=url;
     }
   }
-  let lang = 'RU';
+  let lang = 'EN';
   let preparedMessage = '';
-  const tr = key => I18N[lang][key] ?? I18N.RU[key] ?? key;
+  const tr = key => I18N[lang][key] ?? I18N.EN[key] ?? key;
   function translate(next) {
     lang = I18N[next] ? next : 'RU';
     document.documentElement.lang = lang.toLowerCase();
@@ -284,5 +284,5 @@
   // Avoid browser broken-image badges when demonstration URLs are offline.
   const bindImageFallbacks = root => root.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>{img.style.visibility='hidden'}, {once:true}));
   bindImageFallbacks(document);
-  translate('RU');route();
+  translate('EN');route();
 })();
