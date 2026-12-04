@@ -2,12 +2,15 @@
 (async () => {
   'use strict';
   const asset = (id, width = 1500) => `https://images.unsplash.com/${id}?w=${width}&q=85`;
-  const names = ['lighting','fashion','jewelry','beauty','electronics','home','industrial'];
+  const names = ['lighting','kids-dress','underwear','shoes-bags','wear','jewelry','beauty','electronics','home','industrial'];
   const services = ['video','videoGeneration','infographics','photoGeneration','layout'];
   const media = {
     lighting:['photo-1540932239986-30128078f3c5','photo-1507473885765-e6ed057f782c','photo-1600607687939-ce8a6c25118c','photo-1542728928-1413d1894ed1','photo-1600210492486-724fe5c67fb0','photo-1600607687920-4e2a09cf159d'],
     jewelry:['photo-1483985988355-763728e1935b'],
-    fashion:['photo-1483985988355-763728e1935b','photo-1529139574466-a303027c1d8b','photo-1542291026-7eec264c27ff','photo-1551232864-3f0890e580d9','photo-1515886657613-9f3515b0c78f','photo-1547949003-9792a18a2601'],
+    'kids-dress':['photo-1529139574466-a303027c1d8b'],
+    underwear:['photo-1515886657613-9f3515b0c78f'],
+    'shoes-bags':['photo-1547949003-9792a18a2601'],
+    wear:['photo-1551232864-3f0890e580d9'],
     beauty:['photo-1608248543803-ba4f8c70ae0b','photo-1596462502278-27bfdc403348','photo-1570172619644-dfd03ed5d881','photo-1556228720-195a672e8a03','photo-1620916566398-39f1143ab7be','photo-1611930022073-b7a4ba5fcccd'],
     electronics:['photo-1498049794561-7780e7231661','photo-1523275335684-37898b6baf30','photo-1505740420928-5e560c06d30e','photo-1512499617640-c74ae3a79d37','photo-1517336714731-489689fd1ca8','photo-1583394838336-acd977736f90'],
     home:['photo-1600607687920-4e2a09cf159d','photo-1555041469-a586c61ea9bc','photo-1600210492486-724fe5c67fb0','photo-1513506003901-1e6a229e2d15','photo-1578749556568-bc2c40e68b61','photo-1490312278390-ab64016e0aa9'],
@@ -92,6 +95,9 @@
   // User-editable data lives in public/content/site.json.
   let editedContent=window.__PORTFOLIO_CONTENT__ || null;
   if(!editedContent){try{const r=await fetch('/content/site.json',{cache:'no-store'});if(r.ok)editedContent=await r.json()}catch(_e){console.warn('Editable content not loaded; using preview fallbacks')}}
+  // New category labels also work when site.json cannot be loaded.
+  const categoryFallback = {"RU":{"cat_kids-dress":"Детская одежда","cat_kids-dress_desc":"Платья, комплекты и детали детской одежды","cat_underwear":"Нижнее бельё","cat_underwear_desc":"Фактура тканей, посадка и аккуратная ретушь","cat_shoes-bags":"Обувь и сумки","cat_shoes-bags_desc":"Кожа, фурнитура, материалы и форма","cat_wear":"Одежда","cat_wear_desc":"Одежда, ткани, силуэт и каталожная ретушь"},"EN":{"cat_kids-dress":"Kidswear","cat_kids-dress_desc":"Children’s clothing, dresses and fine details","cat_underwear":"Underwear & Lingerie","cat_underwear_desc":"Fabric texture, fit and refined finishing","cat_shoes-bags":"Shoes & Bags","cat_shoes-bags_desc":"Leather, hardware, materials and shape","cat_wear":"Clothing","cat_wear_desc":"Garments, textiles, silhouette and retouching"},"TH":{"cat_kids-dress":"เสื้อผ้าเด็ก","cat_kids-dress_desc":"ชุดเด็ก เดรสและรายละเอียดของเนื้อผ้า","cat_underwear":"ชุดชั้นใน","cat_underwear_desc":"เนื้อผ้า รูปทรงและการรีทัชอย่างประณีต","cat_shoes-bags":"รองเท้าและกระเป๋า","cat_shoes-bags_desc":"หนัง อะไหล่ วัสดุและรูปทรง","cat_wear":"เสื้อผ้า","cat_wear_desc":"เสื้อผ้า เนื้อผ้า รูปทรงและการรีทัช"}};
+  for(const code of ['RU','EN','TH']) Object.assign(I18N[code], categoryFallback[code]);
   if(editedContent?.translations){for(const code of ['RU','EN','TH'])Object.assign(I18N[code],editedContent.translations[code]||{});}
   // Editable cover images (hero, category and capability cards).
   if(editedContent?.covers){
@@ -129,7 +135,7 @@
   const header = $('#site-header'), home = $('#home-view'), gallery = $('#gallery-view');
   // The same gallery component supports product categories and creative services.
   const currentView = () => {
-    const match = location.hash.match(/^#(category|service)\/([a-zA-Z]+)$/);
+    const match = location.hash.match(/^#(category|service)\/([a-zA-Z-]+)$/);
     if (!match) return null;
     const [ , type, id ] = match;
     if (type === 'category' && names.includes(id)) return {type,id};
@@ -194,7 +200,7 @@
     $('#gallery-grid').innerHTML=items.join('');
     $('#gallery-grid').classList.toggle('is-service',isService);
     // Keep sequential slide portfolios in their exact authored order.
-    $('#gallery-grid').classList.toggle('is-sequential',type==='category'&&['lighting','fashion'].includes(id));
+    $('#gallery-grid').classList.toggle('is-sequential',type==='category'&&['lighting','kids-dress','underwear','shoes-bags','wear'].includes(id));
     if(Array.isArray(custom) && custom.length){
       for(const [i,entry] of custom.entries()){
         const btn=$(`#gallery-grid [data-edit-index="${i}"]`);
