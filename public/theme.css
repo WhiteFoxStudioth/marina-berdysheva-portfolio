@@ -198,7 +198,7 @@ button:not(.send-button):not(.copy-button):hover { color:var(--accent); }
 
 /* Hero / The Art of Detail. Four original WebP files, editable in content/site.json. */
 .site-header:not(.is-solid):not(.in-gallery){background:#151515;color:#f7f4ee}
-.hero.hero--detail{--hero-header:78px;--hero-footer:56px;background:#151515;min-height:600px;isolation:isolate;color:#fff}
+.hero.hero--detail{--hero-header:78px;--hero-footer:0px;background:#151515;min-height:600px;isolation:isolate;color:#fff}
 .hero--detail::before{inset:var(--hero-header) 0 var(--hero-footer);z-index:1;pointer-events:none;background:linear-gradient(180deg,#00000012 0%,#00000010 24%,#000000a3 49%,#000000aa 69%,#00000011 100%)}
 .hero__panels{position:absolute;inset:var(--hero-header) 0 var(--hero-footer);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));z-index:0}
 .hero__panel{position:relative;min-width:0;min-height:0;overflow:hidden;background:#262626}
@@ -209,16 +209,13 @@ button:not(.send-button):not(.copy-button):hover { color:var(--accent); }
 .hero--detail .hero__subtitle{max-width:95%;font-size:clamp(11px,1.12vw,22px);letter-spacing:.22em;line-height:1.55;color:white}
 .hero__cta{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:46px;min-width:clamp(190px,16.7vw,320px);padding:12px 22px;border:1px solid #ffffffd9;color:white;font-size:clamp(11px,.88vw,17px);letter-spacing:.11em;text-transform:uppercase;margin-top:8px}
 .hero--detail .hero__cta:hover,.hero--detail .hero__cta:focus-visible{color:#151515;background:#f7f4ee;border-color:#f7f4ee}
-.hero__materials{position:absolute;inset:auto 0 0;height:var(--hero-footer);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;text-align:center;z-index:2;background:#151515;color:#c1bab0;font-size:clamp(9px,.72vw,13px);letter-spacing:.13em;padding:0 6px}
-.hero__materials span{padding:0 5px}
 html[lang=th] .hero--detail .hero__title{font-family:'Noto Sans Thai',sans-serif;font-size:clamp(35px,5.3vw,102px)}
 @media(max-width:700px){
- .hero.hero--detail{--hero-footer:52px;min-height:580px}
+ .hero.hero--detail{--hero-footer:0px;min-height:580px}
  .hero__panels{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}
  .hero--detail::before{background:linear-gradient(180deg,#00000018 0%,#00000060 27%,#000000bb 50%,#00000080 75%,#00000016 100%)}
  .hero--detail .hero__inner{padding:20px 18px;gap:19px;transform:none}
  .hero--detail .hero__title{font-size:clamp(43px,10.5vw,72px);line-height:1.08;max-width:95%}
  .hero--detail .hero__subtitle{font-size:10px;letter-spacing:.15em;max-width:96%}
  .hero--detail .overline{font-size:10px;letter-spacing:.15em}
- .hero__materials{grid-template-columns:repeat(2,minmax(0,1fr));font-size:9px;letter-spacing:.08em;line-height:1.25;padding:5px 8px}
 }
