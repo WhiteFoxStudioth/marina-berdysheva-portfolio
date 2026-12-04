@@ -30,14 +30,25 @@ import Footer from './Footer.astro';
   </nav>
 </header>
 <main id="home-view">
-  <section class="hero" id="top" aria-label="Homepage">
-    <div class="hero__inner">
-      <div class="overline" data-i18n="heroTop">PRODUCT RETOUCHING · ART DIRECTION</div>
-      <h1 class="hero__title" data-i18n="heroTitle">Experience in every detail.</h1>
-      <p class="hero__subtitle" data-i18n="heroSub">HIGH-END PRODUCT RETOUCHING FOR BRANDS WORLDWIDE</p>
+  <section class="hero hero--detail" id="top" aria-label="Homepage">
+    <div class="hero__panels" aria-hidden="true">
+      <div class="hero__panel"><img src="/uploads/lighting/LE10.webp.webp" data-hero-slot="light-glass" data-focus-x="0.79" data-focus-y="0.29" data-zoom="1.95" alt="" loading="eager" decoding="async" fetchpriority="high"></div>
+      <div class="hero__panel"><img src="/uploads/jewelry/J01_01.webp" data-hero-slot="precious-metal" data-focus-x="0.45" data-focus-y="0.5" data-zoom="1.48" alt="" loading="eager" decoding="async"></div>
+      <div class="hero__panel"><img src="/uploads/shoes-bags/SB06.webp" data-hero-slot="leather" data-focus-x="0.51" data-focus-y="0.6" data-zoom="1.65" alt="" loading="eager" decoding="async"></div>
+      <div class="hero__panel"><img src="/uploads/wear/W13_06.webp" data-hero-slot="textile" data-focus-x="0.54" data-focus-y="0.57" data-zoom="2.25" alt="" loading="eager" decoding="async"></div>
     </div>
-    <div class="marquee" aria-hidden="true" hidden><div class="marquee__track"><div class="marquee__set"><span>ATELIER NO.8</span><span>NOVA OBJECTS</span><span>FORMA</span><span>VOLUME STUDIO</span><span>MONO</span><span>VELORA</span></div><div class="marquee__set"><span>ATELIER NO.8</span><span>NOVA OBJECTS</span><span>FORMA</span><span>VOLUME STUDIO</span><span>MONO</span><span>VELORA</span></div></div></div>
-    <a class="hero__arrow" href="#stats" aria-label="Scroll down">↓</a>
+    <div class="hero__inner">
+      <div class="overline" data-i18n="heroTop">PRECISION / TEXTURE / LIGHT</div>
+      <h1 class="hero__title" data-i18n="heroTitle">The art of detail.</h1>
+      <p class="hero__subtitle" data-i18n="heroSub">HIGH-END PRODUCT RETOUCHING</p>
+      <a class="hero__cta" href="#portfolio"><span data-i18n="viewWork">VIEW PORTFOLIO</span><span aria-hidden="true">→</span></a>
+    </div>
+    <div class="hero__materials">
+      <span data-i18n="heroMaterial1">01  LIGHT &amp; GLASS</span>
+      <span data-i18n="heroMaterial2">02  PRECIOUS METAL</span>
+      <span data-i18n="heroMaterial3">03  LEATHER</span>
+      <span data-i18n="heroMaterial4">04  TEXTILE</span>
+    </div>
   </section>
   <p class="publication-note" data-i18n="demoNotice">Concept preview · images and brand names are illustrative, not a client list</p>
   <section class="stats" id="stats">
