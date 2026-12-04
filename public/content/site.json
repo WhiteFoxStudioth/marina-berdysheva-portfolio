@@ -2743,7 +2743,7 @@
     "service/infographics": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1000&q=78",
     "service/photoGeneration": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1300&q=78",
     "service/layout": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=1300&q=78",
-    "hero": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=2000&q=86",
+    "hero": "/uploads/shoes-bags/SB01_01.webp",
     "category/jewelry": "/uploads/jewelry/J01_01.webp"
   }
 }

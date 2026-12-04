@@ -2,8 +2,10 @@
 (async () => {
   'use strict';
   const asset = (id, width = 1500) => `https://images.unsplash.com/${id}?w=${width}&q=85`;
-  const names = ['lighting','kids-dress','underwear','shoes-bags','wear','jewelry','beauty','electronics','home','industrial'];
-  const services = ['video','videoGeneration','infographics','photoGeneration','layout'];
+  // Only galleries with original portfolio assets are public; draft galleries remain in site.json.
+  const names = ['lighting','kids-dress','underwear','shoes-bags','wear','jewelry','beauty','electronics'];
+  // Service sample galleries are retained in the editable data but not publicly accessible.
+  const services = [];
   const media = {
     lighting:['photo-1540932239986-30128078f3c5','photo-1507473885765-e6ed057f782c','photo-1600607687939-ce8a6c25118c','photo-1542728928-1413d1894ed1','photo-1600210492486-724fe5c67fb0','photo-1600607687920-4e2a09cf159d'],
     jewelry:['photo-1483985988355-763728e1935b'],
