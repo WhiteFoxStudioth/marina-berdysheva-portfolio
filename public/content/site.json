@@ -648,70 +648,1265 @@
     ],
     "category/fashion": [
       {
-        "src": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1400&q=85",
+        "src": "/uploads/kids-dress/KD01.webp",
+        "sku": "KD01",
+        "collection": "kids-dress",
+        "width": 3000,
+        "height": 2003,
+        "featured": false,
         "alt": {
-          "RU": "Демонстрационное изображение 1",
-          "EN": "Demo image 1",
-          "TH": "ภาพตัวอย่าง 1"
-        },
+          "RU": "Детская одежда — KD01",
+          "EN": "Kidswear — KD01",
+          "TH": "เสื้อผ้าเด็ก — KD01"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD02.webp",
+        "sku": "KD02",
+        "collection": "kids-dress",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD02",
+          "EN": "Kidswear — KD02",
+          "TH": "เสื้อผ้าเด็ก — KD02"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD03.webp",
+        "sku": "KD03",
+        "collection": "kids-dress",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD03",
+          "EN": "Kidswear — KD03",
+          "TH": "เสื้อผ้าเด็ก — KD03"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD04.webp",
+        "sku": "KD04",
+        "collection": "kids-dress",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD04",
+          "EN": "Kidswear — KD04",
+          "TH": "เสื้อผ้าเด็ก — KD04"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD05.webp",
+        "sku": "KD05",
+        "collection": "kids-dress",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD05",
+          "EN": "Kidswear — KD05",
+          "TH": "เสื้อผ้าเด็ก — KD05"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD06.webp",
+        "sku": "KD06",
+        "collection": "kids-dress",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD06",
+          "EN": "Kidswear — KD06",
+          "TH": "เสื้อผ้าเด็ก — KD06"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD07.webp",
+        "sku": "KD07",
+        "collection": "kids-dress",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD07",
+          "EN": "Kidswear — KD07",
+          "TH": "เสื้อผ้าเด็ก — KD07"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD08.webp",
+        "sku": "KD08",
+        "collection": "kids-dress",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD08",
+          "EN": "Kidswear — KD08",
+          "TH": "เสื้อผ้าเด็ก — KD08"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD09.webp",
+        "sku": "KD09",
+        "collection": "kids-dress",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD09",
+          "EN": "Kidswear — KD09",
+          "TH": "เสื้อผ้าเด็ก — KD09"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD10.webp",
+        "sku": "KD10",
+        "collection": "kids-dress",
+        "width": 3000,
+        "height": 1174,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD10",
+          "EN": "Kidswear — KD10",
+          "TH": "เสื้อผ้าเด็ก — KD10"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD11.webp",
+        "sku": "KD11",
+        "collection": "kids-dress",
+        "width": 3000,
+        "height": 1140,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD11",
+          "EN": "Kidswear — KD11",
+          "TH": "เสื้อผ้าเด็ก — KD11"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD12.webp",
+        "sku": "KD12",
+        "collection": "kids-dress",
+        "width": 2002,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD12",
+          "EN": "Kidswear — KD12",
+          "TH": "เสื้อผ้าเด็ก — KD12"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD13.webp",
+        "sku": "KD13",
+        "collection": "kids-dress",
+        "width": 2002,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD13",
+          "EN": "Kidswear — KD13",
+          "TH": "เสื้อผ้าเด็ก — KD13"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD14.webp",
+        "sku": "KD14",
+        "collection": "kids-dress",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD14",
+          "EN": "Kidswear — KD14",
+          "TH": "เสื้อผ้าเด็ก — KD14"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD15.webp",
+        "sku": "KD15",
+        "collection": "kids-dress",
+        "width": 2048,
+        "height": 2730,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD15",
+          "EN": "Kidswear — KD15",
+          "TH": "เสื้อผ้าเด็ก — KD15"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD16.webp",
+        "sku": "KD16",
+        "collection": "kids-dress",
+        "width": 1967,
+        "height": 2622,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD16",
+          "EN": "Kidswear — KD16",
+          "TH": "เสื้อผ้าเด็ก — KD16"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD17.webp",
+        "sku": "KD17",
+        "collection": "kids-dress",
+        "width": 1866,
+        "height": 2488,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD17",
+          "EN": "Kidswear — KD17",
+          "TH": "เสื้อผ้าเด็ก — KD17"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD18.webp",
+        "sku": "KD18",
+        "collection": "kids-dress",
+        "width": 1976,
+        "height": 769,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD18",
+          "EN": "Kidswear — KD18",
+          "TH": "เสื้อผ้าเด็ก — KD18"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD19.webp",
+        "sku": "KD19",
+        "collection": "kids-dress",
+        "width": 900,
+        "height": 1200,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD19",
+          "EN": "Kidswear — KD19",
+          "TH": "เสื้อผ้าเด็ก — KD19"
+        }
+      },
+      {
+        "src": "/uploads/kids-dress/KD20.webp",
+        "sku": "KD20",
+        "collection": "kids-dress",
+        "width": 714,
+        "height": 893,
+        "featured": false,
+        "alt": {
+          "RU": "Детская одежда — KD20",
+          "EN": "Kidswear — KD20",
+          "TH": "เสื้อผ้าเด็ก — KD20"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U01.webp",
+        "sku": "U01",
+        "collection": "underwear",
+        "width": 2368,
+        "height": 2056,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U01",
+          "EN": "Lingerie and underwear — U01",
+          "TH": "ชุดชั้นใน — U01"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U02.webp",
+        "sku": "U02",
+        "collection": "underwear",
+        "width": 1810,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U02",
+          "EN": "Lingerie and underwear — U02",
+          "TH": "ชุดชั้นใน — U02"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U03.webp",
+        "sku": "U03",
+        "collection": "underwear",
+        "width": 1116,
+        "height": 1115,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U03",
+          "EN": "Lingerie and underwear — U03",
+          "TH": "ชุดชั้นใน — U03"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U04.webp",
+        "sku": "U04",
+        "collection": "underwear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U04",
+          "EN": "Lingerie and underwear — U04",
+          "TH": "ชุดชั้นใน — U04"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U05.webp",
+        "sku": "U05",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2302,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U05",
+          "EN": "Lingerie and underwear — U05",
+          "TH": "ชุดชั้นใน — U05"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U07.webp",
+        "sku": "U07",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2260,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U07",
+          "EN": "Lingerie and underwear — U07",
+          "TH": "ชุดชั้นใน — U07"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U08.webp",
+        "sku": "U08",
+        "collection": "underwear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U08",
+          "EN": "Lingerie and underwear — U08",
+          "TH": "ชุดชั้นใน — U08"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U09.webp",
+        "sku": "U09",
+        "collection": "underwear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U09",
+          "EN": "Lingerie and underwear — U09",
+          "TH": "ชุดชั้นใน — U09"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U10.webp",
+        "sku": "U10",
+        "collection": "underwear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U10",
+          "EN": "Lingerie and underwear — U10",
+          "TH": "ชุดชั้นใน — U10"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U11.webp",
+        "sku": "U11",
+        "collection": "underwear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U11",
+          "EN": "Lingerie and underwear — U11",
+          "TH": "ชุดชั้นใน — U11"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U12.webp",
+        "sku": "U12",
+        "collection": "underwear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U12",
+          "EN": "Lingerie and underwear — U12",
+          "TH": "ชุดชั้นใน — U12"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U13.webp",
+        "sku": "U13",
+        "collection": "underwear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U13",
+          "EN": "Lingerie and underwear — U13",
+          "TH": "ชุดชั้นใน — U13"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U14.webp",
+        "sku": "U14",
+        "collection": "underwear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U14",
+          "EN": "Lingerie and underwear — U14",
+          "TH": "ชุดชั้นใน — U14"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U15.webp",
+        "sku": "U15",
+        "collection": "underwear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U15",
+          "EN": "Lingerie and underwear — U15",
+          "TH": "ชุดชั้นใน — U15"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U16.webp",
+        "sku": "U16",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2107,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U16",
+          "EN": "Lingerie and underwear — U16",
+          "TH": "ชุดชั้นใน — U16"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U17.webp",
+        "sku": "U17",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2107,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U17",
+          "EN": "Lingerie and underwear — U17",
+          "TH": "ชุดชั้นใน — U17"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U17_01.webp",
+        "sku": "U17",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 1703,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U17_01",
+          "EN": "Lingerie and underwear — U17_01",
+          "TH": "ชุดชั้นใน — U17_01"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U18.webp",
+        "sku": "U18",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2294,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U18",
+          "EN": "Lingerie and underwear — U18",
+          "TH": "ชุดชั้นใน — U18"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U19.webp",
+        "sku": "U19",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2336,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U19",
+          "EN": "Lingerie and underwear — U19",
+          "TH": "ชุดชั้นใน — U19"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U20.webp",
+        "sku": "U20",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2314,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U20",
+          "EN": "Lingerie and underwear — U20",
+          "TH": "ชุดชั้นใน — U20"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U21.webp",
+        "sku": "U21",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2384,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U21",
+          "EN": "Lingerie and underwear — U21",
+          "TH": "ชุดชั้นใน — U21"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U22.webp",
+        "sku": "U22",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2369,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U22",
+          "EN": "Lingerie and underwear — U22",
+          "TH": "ชุดชั้นใน — U22"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U23.webp",
+        "sku": "U23",
+        "collection": "underwear",
+        "width": 3000,
+        "height": 2254,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U23",
+          "EN": "Lingerie and underwear — U23",
+          "TH": "ชุดชั้นใน — U23"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U24.webp",
+        "sku": "U24",
+        "collection": "underwear",
+        "width": 2815,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U24",
+          "EN": "Lingerie and underwear — U24",
+          "TH": "ชุดชั้นใน — U24"
+        }
+      },
+      {
+        "src": "/uploads/underwear/U25.webp",
+        "sku": "U25",
+        "collection": "underwear",
+        "width": 2881,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Нижнее бельё — U25",
+          "EN": "Lingerie and underwear — U25",
+          "TH": "ชุดชั้นใน — U25"
+        }
+      },
+      {
+        "src": "/uploads/shoes-bags/SB01.webp",
+        "sku": "SB01",
+        "collection": "shoes-bags",
+        "width": 3000,
+        "height": 858,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB01",
+          "EN": "Footwear and bags — SB01",
+          "TH": "รองเท้าและกระเป๋า — SB01"
+        }
+      },
+      {
+        "src": "/uploads/shoes-bags/SB01_01.webp",
+        "sku": "SB01",
+        "collection": "shoes-bags",
+        "width": 3000,
+        "height": 1714,
         "featured": true,
-        "width": 1600,
-        "height": 1000
+        "alt": {
+          "RU": "Обувь и сумки — SB01_01",
+          "EN": "Footwear and bags — SB01_01",
+          "TH": "รองเท้าและกระเป๋า — SB01_01"
+        }
       },
       {
-        "src": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1400&q=85",
-        "alt": {
-          "RU": "Демонстрационное изображение 2",
-          "EN": "Demo image 2",
-          "TH": "ภาพตัวอย่าง 2"
-        },
+        "src": "/uploads/shoes-bags/SB02.webp",
+        "sku": "SB02",
+        "collection": "shoes-bags",
+        "width": 3000,
+        "height": 2000,
         "featured": false,
-        "width": 1100,
-        "height": 1500
+        "alt": {
+          "RU": "Обувь и сумки — SB02",
+          "EN": "Footwear and bags — SB02",
+          "TH": "รองเท้าและกระเป๋า — SB02"
+        }
       },
       {
-        "src": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1400&q=85",
-        "alt": {
-          "RU": "Демонстрационное изображение 3",
-          "EN": "Demo image 3",
-          "TH": "ภาพตัวอย่าง 3"
-        },
+        "src": "/uploads/shoes-bags/SB03.webp",
+        "sku": "SB03",
+        "collection": "shoes-bags",
+        "width": 3000,
+        "height": 882,
         "featured": false,
-        "width": 1100,
-        "height": 1100
+        "alt": {
+          "RU": "Обувь и сумки — SB03",
+          "EN": "Footwear and bags — SB03",
+          "TH": "รองเท้าและกระเป๋า — SB03"
+        }
       },
       {
-        "src": "https://images.unsplash.com/photo-1551232864-3f0890e580d9?w=1400&q=85",
-        "alt": {
-          "RU": "Демонстрационное изображение 4",
-          "EN": "Demo image 4",
-          "TH": "ภาพตัวอย่าง 4"
-        },
+        "src": "/uploads/shoes-bags/SB04.webp",
+        "sku": "SB04",
+        "collection": "shoes-bags",
+        "width": 990,
+        "height": 1627,
         "featured": false,
-        "width": 1600,
-        "height": 1000
+        "alt": {
+          "RU": "Обувь и сумки — SB04",
+          "EN": "Footwear and bags — SB04",
+          "TH": "รองเท้าและกระเป๋า — SB04"
+        }
       },
       {
-        "src": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=1400&q=85",
-        "alt": {
-          "RU": "Демонстрационное изображение 5",
-          "EN": "Demo image 5",
-          "TH": "ภาพตัวอย่าง 5"
-        },
+        "src": "/uploads/shoes-bags/SB05.webp",
+        "sku": "SB05",
+        "collection": "shoes-bags",
+        "width": 1125,
+        "height": 1204,
         "featured": false,
-        "width": 1100,
-        "height": 1500
+        "alt": {
+          "RU": "Обувь и сумки — SB05",
+          "EN": "Footwear and bags — SB05",
+          "TH": "รองเท้าและกระเป๋า — SB05"
+        }
       },
       {
-        "src": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=1400&q=85",
+        "src": "/uploads/shoes-bags/SB06.webp",
+        "sku": "SB06",
+        "collection": "shoes-bags",
+        "width": 3000,
+        "height": 2999,
+        "featured": false,
         "alt": {
-          "RU": "Демонстрационное изображение 6",
-          "EN": "Demo image 6",
-          "TH": "ภาพตัวอย่าง 6"
-        },
-        "featured": true,
-        "width": 1100,
-        "height": 1100
+          "RU": "Обувь и сумки — SB06",
+          "EN": "Footwear and bags — SB06",
+          "TH": "รองเท้าและกระเป๋า — SB06"
+        }
+      },
+      {
+        "src": "/uploads/shoes-bags/SB07.webp",
+        "sku": "SB07",
+        "collection": "shoes-bags",
+        "width": 1993,
+        "height": 2989,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB07",
+          "EN": "Footwear and bags — SB07",
+          "TH": "รองเท้าและกระเป๋า — SB07"
+        }
+      },
+      {
+        "src": "/uploads/shoes-bags/SB08.webp",
+        "sku": "SB08",
+        "collection": "shoes-bags",
+        "width": 3000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB08",
+          "EN": "Footwear and bags — SB08",
+          "TH": "รองเท้าและกระเป๋า — SB08"
+        }
+      },
+      {
+        "src": "/uploads/shoes-bags/SB09.webp",
+        "sku": "SB09",
+        "collection": "shoes-bags",
+        "width": 1785,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB09",
+          "EN": "Footwear and bags — SB09",
+          "TH": "รองเท้าและกระเป๋า — SB09"
+        }
+      },
+      {
+        "src": "/uploads/shoes-bags/SB10.webp",
+        "sku": "SB10",
+        "collection": "shoes-bags",
+        "width": 1868,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Обувь и сумки — SB10",
+          "EN": "Footwear and bags — SB10",
+          "TH": "รองเท้าและกระเป๋า — SB10"
+        }
+      },
+      {
+        "src": "/uploads/wear/W01.webp",
+        "sku": "W01",
+        "collection": "wear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W01",
+          "EN": "Apparel — W01",
+          "TH": "เสื้อผ้า — W01"
+        }
+      },
+      {
+        "src": "/uploads/wear/W01_01.webp",
+        "sku": "W01",
+        "collection": "wear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W01_01",
+          "EN": "Apparel — W01_01",
+          "TH": "เสื้อผ้า — W01_01"
+        }
+      },
+      {
+        "src": "/uploads/wear/W02.webp",
+        "sku": "W02",
+        "collection": "wear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W02",
+          "EN": "Apparel — W02",
+          "TH": "เสื้อผ้า — W02"
+        }
+      },
+      {
+        "src": "/uploads/wear/W02_01.webp",
+        "sku": "W02",
+        "collection": "wear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W02_01",
+          "EN": "Apparel — W02_01",
+          "TH": "เสื้อผ้า — W02_01"
+        }
+      },
+      {
+        "src": "/uploads/wear/W03.webp",
+        "sku": "W03",
+        "collection": "wear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W03",
+          "EN": "Apparel — W03",
+          "TH": "เสื้อผ้า — W03"
+        }
+      },
+      {
+        "src": "/uploads/wear/W03_01.webp",
+        "sku": "W03",
+        "collection": "wear",
+        "width": 990,
+        "height": 1526,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W03_01",
+          "EN": "Apparel — W03_01",
+          "TH": "เสื้อผ้า — W03_01"
+        }
+      },
+      {
+        "src": "/uploads/wear/W04.webp",
+        "sku": "W04",
+        "collection": "wear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W04",
+          "EN": "Apparel — W04",
+          "TH": "เสื้อผ้า — W04"
+        }
+      },
+      {
+        "src": "/uploads/wear/W05.webp",
+        "sku": "W05",
+        "collection": "wear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W05",
+          "EN": "Apparel — W05",
+          "TH": "เสื้อผ้า — W05"
+        }
+      },
+      {
+        "src": "/uploads/wear/W06.webp",
+        "sku": "W06",
+        "collection": "wear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W06",
+          "EN": "Apparel — W06",
+          "TH": "เสื้อผ้า — W06"
+        }
+      },
+      {
+        "src": "/uploads/wear/W07.webp",
+        "sku": "W07",
+        "collection": "wear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W07",
+          "EN": "Apparel — W07",
+          "TH": "เสื้อผ้า — W07"
+        }
+      },
+      {
+        "src": "/uploads/wear/W08.webp",
+        "sku": "W08",
+        "collection": "wear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W08",
+          "EN": "Apparel — W08",
+          "TH": "เสื้อผ้า — W08"
+        }
+      },
+      {
+        "src": "/uploads/wear/W09.webp",
+        "sku": "W09",
+        "collection": "wear",
+        "width": 2000,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W09",
+          "EN": "Apparel — W09",
+          "TH": "เสื้อผ้า — W09"
+        }
+      },
+      {
+        "src": "/uploads/wear/W10.webp",
+        "sku": "W10",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W10",
+          "EN": "Apparel — W10",
+          "TH": "เสื้อผ้า — W10"
+        }
+      },
+      {
+        "src": "/uploads/wear/W10_01.webp",
+        "sku": "W10",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W10_01",
+          "EN": "Apparel — W10_01",
+          "TH": "เสื้อผ้า — W10_01"
+        }
+      },
+      {
+        "src": "/uploads/wear/W11.webp",
+        "sku": "W11",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W11",
+          "EN": "Apparel — W11",
+          "TH": "เสื้อผ้า — W11"
+        }
+      },
+      {
+        "src": "/uploads/wear/W11_01.webp",
+        "sku": "W11",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W11_01",
+          "EN": "Apparel — W11_01",
+          "TH": "เสื้อผ้า — W11_01"
+        }
+      },
+      {
+        "src": "/uploads/wear/W12.webp",
+        "sku": "W12",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W12",
+          "EN": "Apparel — W12",
+          "TH": "เสื้อผ้า — W12"
+        }
+      },
+      {
+        "src": "/uploads/wear/W12_01.webp",
+        "sku": "W12",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W12_01",
+          "EN": "Apparel — W12_01",
+          "TH": "เสื้อผ้า — W12_01"
+        }
+      },
+      {
+        "src": "/uploads/wear/W13_01.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 2002,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_01",
+          "EN": "Apparel — W13_01",
+          "TH": "เสื้อผ้า — W13_01"
+        }
+      },
+      {
+        "src": "/uploads/wear/W13_02.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 2002,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_02",
+          "EN": "Apparel — W13_02",
+          "TH": "เสื้อผ้า — W13_02"
+        }
+      },
+      {
+        "src": "/uploads/wear/W13_03.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 3000,
+        "height": 2002,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_03",
+          "EN": "Apparel — W13_03",
+          "TH": "เสื้อผ้า — W13_03"
+        }
+      },
+      {
+        "src": "/uploads/wear/W13_04.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 3000,
+        "height": 2002,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_04",
+          "EN": "Apparel — W13_04",
+          "TH": "เสื้อผ้า — W13_04"
+        }
+      },
+      {
+        "src": "/uploads/wear/W13_05.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 2002,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_05",
+          "EN": "Apparel — W13_05",
+          "TH": "เสื้อผ้า — W13_05"
+        }
+      },
+      {
+        "src": "/uploads/wear/W13_06.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 3000,
+        "height": 2002,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_06",
+          "EN": "Apparel — W13_06",
+          "TH": "เสื้อผ้า — W13_06"
+        }
+      },
+      {
+        "src": "/uploads/wear/W13_07.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 3000,
+        "height": 2002,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_07",
+          "EN": "Apparel — W13_07",
+          "TH": "เสื้อผ้า — W13_07"
+        }
+      },
+      {
+        "src": "/uploads/wear/W13_08.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 3000,
+        "height": 2002,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_08",
+          "EN": "Apparel — W13_08",
+          "TH": "เสื้อผ้า — W13_08"
+        }
+      },
+      {
+        "src": "/uploads/wear/W13_09.webp",
+        "sku": "W13",
+        "collection": "wear",
+        "width": 3000,
+        "height": 1605,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W13_09",
+          "EN": "Apparel — W13_09",
+          "TH": "เสื้อผ้า — W13_09"
+        }
+      },
+      {
+        "src": "/uploads/wear/W14.webp",
+        "sku": "W14",
+        "collection": "wear",
+        "width": 3000,
+        "height": 1726,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W14",
+          "EN": "Apparel — W14",
+          "TH": "เสื้อผ้า — W14"
+        }
+      },
+      {
+        "src": "/uploads/wear/W15.webp",
+        "sku": "W15",
+        "collection": "wear",
+        "width": 900,
+        "height": 1200,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W15",
+          "EN": "Apparel — W15",
+          "TH": "เสื้อผ้า — W15"
+        }
+      },
+      {
+        "src": "/uploads/wear/W16.webp",
+        "sku": "W16",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W16",
+          "EN": "Apparel — W16",
+          "TH": "เสื้อผ้า — W16"
+        }
+      },
+      {
+        "src": "/uploads/wear/W17.webp",
+        "sku": "W17",
+        "collection": "wear",
+        "width": 900,
+        "height": 1200,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W17",
+          "EN": "Apparel — W17",
+          "TH": "เสื้อผ้า — W17"
+        }
+      },
+      {
+        "src": "/uploads/wear/W17_01.webp",
+        "sku": "W17",
+        "collection": "wear",
+        "width": 900,
+        "height": 1200,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W17_01",
+          "EN": "Apparel — W17_01",
+          "TH": "เสื้อผ้า — W17_01"
+        }
+      },
+      {
+        "src": "/uploads/wear/W18.webp",
+        "sku": "W18",
+        "collection": "wear",
+        "width": 3000,
+        "height": 935,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W18",
+          "EN": "Apparel — W18",
+          "TH": "เสื้อผ้า — W18"
+        }
+      },
+      {
+        "src": "/uploads/wear/W19.webp",
+        "sku": "W19",
+        "collection": "wear",
+        "width": 3000,
+        "height": 1016,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W19",
+          "EN": "Apparel — W19",
+          "TH": "เสื้อผ้า — W19"
+        }
+      },
+      {
+        "src": "/uploads/wear/W20.webp",
+        "sku": "W20",
+        "collection": "wear",
+        "width": 3000,
+        "height": 1278,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W20",
+          "EN": "Apparel — W20",
+          "TH": "เสื้อผ้า — W20"
+        }
+      },
+      {
+        "src": "/uploads/wear/W21.webp",
+        "sku": "W21",
+        "collection": "wear",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W21",
+          "EN": "Apparel — W21",
+          "TH": "เสื้อผ้า — W21"
+        }
+      },
+      {
+        "src": "/uploads/wear/W21_01.webp",
+        "sku": "W21",
+        "collection": "wear",
+        "width": 2003,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W21_01",
+          "EN": "Apparel — W21_01",
+          "TH": "เสื้อผ้า — W21_01"
+        }
+      },
+      {
+        "src": "/uploads/wear/W22.webp",
+        "sku": "W22",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W22",
+          "EN": "Apparel — W22",
+          "TH": "เสื้อผ้า — W22"
+        }
+      },
+      {
+        "src": "/uploads/wear/W23.webp",
+        "sku": "W23",
+        "collection": "wear",
+        "width": 3000,
+        "height": 1495,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W23",
+          "EN": "Apparel — W23",
+          "TH": "เสื้อผ้า — W23"
+        }
+      },
+      {
+        "src": "/uploads/wear/W24.webp",
+        "sku": "W24",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W24",
+          "EN": "Apparel — W24",
+          "TH": "เสื้อผ้า — W24"
+        }
+      },
+      {
+        "src": "/uploads/wear/W25.webp",
+        "sku": "W25",
+        "collection": "wear",
+        "width": 2250,
+        "height": 3000,
+        "featured": false,
+        "alt": {
+          "RU": "Одежда — W25",
+          "EN": "Apparel — W25",
+          "TH": "เสื้อผ้า — W25"
+        }
       }
     ],
     "category/beauty": [
@@ -1505,7 +2700,7 @@
   },
   "covers": {
     "category/lighting": "/uploads/lighting/LE01.webp.webp",
-    "category/fashion": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600&q=82",
+    "category/fashion": "/uploads/shoes-bags/SB01_01.webp",
     "category/beauty": "/uploads/cosmetics/C01_0.webp",
     "category/electronics": "/uploads/household-appliances/HA01_01.webp",
     "category/home": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1600&q=82",

@@ -194,11 +194,11 @@
     $('#gallery-grid').innerHTML=items.join('');
     $('#gallery-grid').classList.toggle('is-service',isService);
     // Keep sequential slide portfolios in their exact authored order.
-    $('#gallery-grid').classList.toggle('is-sequential',type==='category'&&id==='lighting');
+    $('#gallery-grid').classList.toggle('is-sequential',type==='category'&&['lighting','fashion'].includes(id));
     if(Array.isArray(custom) && custom.length){
       for(const [i,entry] of custom.entries()){
         const btn=$(`#gallery-grid [data-edit-index="${i}"]`);
-        if(btn){const img=btn.querySelector('img');img.src=entry.src;img.alt=entry.alt?.[lang]||entry.alt?.RU||title;btn.dataset.photo=entry.src;}
+        if(btn){const img=btn.querySelector('img');img.src=entry.src;img.alt=entry.alt?.[lang]||entry.alt?.EN||entry.alt?.RU||title;if(entry.width>0&&entry.height>0){img.width=entry.width;img.height=entry.height;}btn.dataset.photo=entry.src;}
         const tile=$(`#gallery-grid [data-text-index="${i}"]`);
         if(tile){const t=document.createElement('span');t.textContent=entry.text?.[lang]||entry.text?.RU||'';tile.append(t);}
         const video=$(`#gallery-grid [data-video-index="${i}"]`);
@@ -222,7 +222,7 @@
     grid.querySelectorAll('.fluid-item').forEach(btn=>{
       const img=btn.querySelector('img');const two=btn.classList.contains('featured')&&cols>1;
       const w=two?2*cell+gap:cell;
-      const ratio=img.naturalWidth&&img.naturalHeight?img.naturalWidth/img.naturalHeight:1.25;
+      const ratio=img.naturalWidth&&img.naturalHeight?img.naturalWidth/img.naturalHeight:(Number(img.getAttribute('width'))/Number(img.getAttribute('height'))||1.25);
       const h=Math.min(1000,Math.max(95,w/ratio));
       btn.style.gridColumn=`span ${two?2:1}`;
       btn.style.height=`${h}px`;
